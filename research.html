@@ -14,8 +14,7 @@
       <a class="brand" href="index.html">
         <img src="images/profile_web.jpg" alt="Haonan Gao">
         <span>
-          <span class="nm">Haonan (Eric) Gao</span><br>
-          <span class="sb">M.S., Biostatistics &middot; Yale University</span>
+          <span class="nm">Haonan (Eric) Gao</span>
         </span>
       </a>
       <nav class="navlinks">
@@ -172,16 +171,21 @@
           <figcaption>LLM&ndash;RAG pipeline: text processing and embedding, multi-stage retrieval with no-look-ahead constraints, evidence compression, and constrained project generation with optional QLoRA calibration.</figcaption>
         </figure>
         <div class="pbody">
-          <h3>Measuring Firms&rsquo; Investment Opportunities with Language Models</h3>
-          <p class="pmeta"><b>Paper in progress</b> &middot; with Song Ma and Allen Hu</p>
+          <h3><a href="https://allenanhu.github.io/papers/hm_aiq.pdf" target="_blank" rel="noopener">Putting Marginal Back in Tobin&rsquo;s <i>q</i></a></h3>
+          <p class="pmeta"><b>2026 | Working paper</b> &middot; by Professor Allen Hu and Professor Song Ma</p>
           <p class="pdesc">
-            For each firm and year, a language model reads only the public record available at the time (annual
-            reports, earnings calls, patents and news) and proposes the projects the firm could take on next, with
-            a value and a cost for each. I built the pipeline: a retrieval archive of tens of millions of passages
-            with date filters so that no estimate can use a later document, open-weight models served and
-            fine-tuned on a GPU cluster, and a dataset of projects that firms actually disclosed, used to check
-            the generated ones. The sample covers about 100,000 firm-years of U.S. public firms.
+            I am a research assistant on this paper, which builds a marginal <i>q</i> from the bottom up. For each
+            firm and year, a language model reads only documents dated before that year (the firm&rsquo;s and its
+            peers&rsquo; 10-K filings, patents, earnings calls and news) and proposes the projects the firm could take
+            on next, with a market value and a cost for each. I built most of the pipeline behind the measure: the
+            retrieval archive and its date filters, the open-weight models and their serving and fine-tuning on a
+            GPU cluster, and the dataset of projects that firms actually disclosed, which is used to check the
+            generated ones. The paper has been invited for dual submission by the Journal of Financial Economics
+            and the Review of Financial Studies, and the authors have presented it at NBER Corporate Finance and SITE.
           </p>
+          <div class="plinks">
+            <a href="https://allenanhu.github.io/papers/hm_aiq.pdf" target="_blank" rel="noopener">PDF</a>
+          </div>
         </div>
       </div>
     </div>
@@ -193,7 +197,6 @@
     <div class="footer-inner">
       <div>
         <div class="nm">Haonan (Eric) Gao</div>
-        <div class="sb">M.S. in Biostatistics (Data Science Track), Yale University</div>
       </div>
       <div class="rt">
         New Haven, CT<br>
