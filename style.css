@@ -2,6 +2,11 @@
    Haonan (Eric) Gao — personal site
    Clean, modern, minimal. Edit the variables below to retheme.
    ========================================================= */
+/* STIX Two Text for headings (SIL Open Font License, see fonts/OFL.txt) */
+@font-face{font-family:"STIX Two Text";font-style:normal;font-weight:400 700;font-display:swap;
+  src:url("fonts/stix-two-text-latin-wght-normal.woff2") format("woff2");}
+@font-face{font-family:"STIX Two Text";font-style:italic;font-weight:400 700;font-display:swap;
+  src:url("fonts/stix-two-text-latin-wght-italic.woff2") format("woff2");}
 :root{
   --ink:#1b2430;        /* primary text / big headings */
   --navy:#1e3a5f;       /* primary accent (buttons, eyebrows) */
@@ -11,9 +16,9 @@
   --bg:#ffffff;
   --bg-alt:#f6f7f9;     /* alternating section background */
   --chip:#eef2f7;
-  --serif:Georgia,"Times New Roman",serif;
+  --serif:"STIX Two Text",Georgia,"Times New Roman",serif;
   --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-  --maxw:1400px;
+  --maxw:1240px;
 }
 [id]{scroll-margin-top:84px;}  /* keep anchored sections clear of the sticky nav */
 *{box-sizing:border-box}
@@ -44,12 +49,14 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
 .navlinks a.active{background:#eaf0f7;color:var(--navy);}
 
 /* ---------- hero ---------- */
-.hero{display:grid;grid-template-columns:1.45fr 1fr;gap:10rem;align-items:center;
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:5rem;align-items:center;
   padding:3.8rem 0 3.2rem;}
 .hero h1{font-family:var(--serif);font-weight:400;color:var(--ink);
   font-size:clamp(2.2rem,4.6vw,3.4rem);line-height:1.08;margin:.1rem 0 .5rem;}
 .hero .title{color:var(--navy-2);font-weight:700;font-size:1.08rem;margin:0 0 1.1rem;}
-.hero .bio{color:#39414e;font-size:1.02rem;margin:0 0 1.6rem;}
+.hero .bio{color:#39414e;font-size:1.04rem;line-height:1.7;margin:0 0 1.15rem;}
+.hero .bio a{color:var(--navy-2);text-underline-offset:.16em;}
+.hero .btn-row{margin-top:1.7rem;}
 .btn-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.1rem;}
 .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:.95rem;
   padding:.62rem 1.25rem;border-radius:8px;transition:transform .12s,box-shadow .15s,background .15s,border-color .15s;}
@@ -61,7 +68,8 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
 .textlinks a{color:var(--muted);text-decoration:none;font-weight:600;
   border-bottom:1.5px solid transparent;transition:color .15s,border-color .15s;}
 .textlinks a:hover{color:var(--navy);border-color:var(--navy);}
-.hero-photo{width:95%;border-radius:14px;box-shadow:0 14px 40px rgba(27,36,48,.16);}
+.hero-photo{width:100%;max-width:390px;height:auto;justify-self:end;border-radius:14px;
+  box-shadow:0 1px 2px rgba(27,36,48,.08),0 18px 44px -12px rgba(27,36,48,.28);}
 
 /* ---------- sections ---------- */
 .section{padding:3.4rem 0;}
@@ -73,10 +81,10 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
 .card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;
   display:flex;flex-direction:column;transition:transform .18s,box-shadow .2s,border-color .2s;}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(27,36,48,.1);border-color:#d7dde6;}
-.card .fig{width:100%;height:380px;object-fit:contain;background:var(--bg-alt);border-bottom:1px solid var(--line);}
+.card .fig{width:100%;height:270px;object-fit:contain;background:#fff;padding:18px 20px;border-bottom:1px solid var(--line);}
 .card .body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1;}
 .card .body h3{font-size:1.08rem;line-height:1.3;margin:0 0 .5rem;color:var(--ink);font-weight:700;}
-.card .body p{color:var(--muted);font-size:.94rem;margin:0;flex:1;}
+.card .body p{color:#4b5563;font-size:.95rem;line-height:1.65;margin:0;flex:1;}
 
 /* publications */
 .year{font-family:var(--serif);font-weight:400;color:var(--ink);font-size:1.4rem;margin:1.8rem 0 .3rem;}
@@ -163,10 +171,11 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
 .project .pmeta .pbadge{display:inline-block;background:var(--chip);color:var(--navy);
   font-size:.85rem;font-weight:700;padding:.14rem .55rem;border-radius:999px;margin:0 .12rem;vertical-align:.06em;}
 .project .pdesc{color:#39414e;font-size:.98rem;margin:0 0 1.05rem;}
-.project .plinks{display:flex;gap:1.2rem;flex-wrap:wrap;}
-.project .plinks a{color:var(--navy);font-size:.9rem;font-weight:700;text-decoration:none;
+.project .plinks,.pub .plinks{display:flex;gap:.3rem 1.2rem;flex-wrap:wrap;}
+.project .plinks a,.pub .plinks a{color:var(--navy);font-size:.9rem;font-weight:700;text-decoration:none;
   border-bottom:1.5px solid transparent;transition:border-color .15s;}
-.project .plinks a:hover{border-color:var(--navy);}
+.project .plinks a:hover,.pub .plinks a:hover{border-color:var(--navy);}
+.pub .plinks{margin:0 0 .7rem;}
 .project.no-fig{grid-template-columns:1fr;}
 
 /* ---------- list blocks (activities / awards) ---------- */
@@ -197,4 +206,24 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
   .brand .nm{white-space:nowrap;}
   .navlinks{gap:.1rem;}
   .navlinks a{padding:.3rem .5rem;}
+}
+
+/* ---------- polish ---------- */
+.container{width:100%;}   /* body is a flex column: without this, short pages (Activities, Contact) shrink to their content */
+h1,h2,h3,.pub .pt{text-wrap:balance;}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+a:focus-visible,summary:focus-visible,.btn:focus-visible{outline:2px solid var(--navy-2);outline-offset:3px;border-radius:4px;}
+.hero h1{letter-spacing:-.012em;}
+.page-head h1,h2.section-title,.theme-block h2{letter-spacing:-.008em;}
+.card,.edu,.contact-card{box-shadow:0 1px 2px rgba(27,36,48,.04);}
+.pub,.project{box-shadow:0 1px 2px rgba(27,36,48,.03);}
+.brand img{box-shadow:0 0 0 1px var(--line);}
+@media(max-width:860px){
+  .hero-photo{justify-self:start;max-width:260px;}
+  .card .fig{height:220px;padding:14px;}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .card,.btn{transition:none;}
+  .card:hover,.btn.primary:hover{transform:none;}
 }
