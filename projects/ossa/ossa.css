@@ -13,8 +13,8 @@
 .ossa-skip:focus { top: 12px; }
 .ossa-topbar { position: sticky; top: 0; z-index: 40; background: var(--bar); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
 .ossa-topbar-inner { min-height: 68px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
-.ossa-back { font-size: .9rem; font-weight: 650; color: var(--ink); text-decoration: none; }
-.ossa-back span { color: var(--navy-2); margin-right: .4rem; }
+.ossa-back { display: flex; align-items: center; gap: .6rem; font-size: .9rem; font-weight: 650; color: var(--ink); text-decoration: none; }
+.ossa-back [aria-hidden] { color: var(--navy-2); }
 .ossa-nav { margin-left: auto; display: flex; gap: 1.5rem; font-size: .85rem; }
 .ossa-nav a { color: var(--muted); text-decoration: none; }
 .ossa-nav a:hover, .ossa-back:hover { color: var(--navy-2); }
@@ -105,10 +105,10 @@
   .ossa-overview, .ossa-method, .ossa-results { padding-block: 44px; }
 }
 
-@media (max-width: 660px) {
+@media (max-width: 700px) {
   .ossa-page [id] { scroll-margin-top: 108px; }
   .ossa-topbar-inner { flex-wrap: wrap; gap: 9px; padding-block: 13px 12px; }
-  .ossa-back { font-size: .83rem; }
+  .ossa-back { flex: 1; max-width: max-content; font-size: .83rem; }
   .ossa-nav { order: 1; width: 100%; justify-content: center; gap: 1.6rem; font-size: .76rem; }
 }
 @media (max-width: 540px) {
