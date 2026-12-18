@@ -9,18 +9,18 @@
 .ossa-reading { max-width: var(--ossa-reading); }
 .ossa-page a { text-underline-offset: .2em; }
 .ossa-page a:focus-visible, .ossa-table-scroll:focus-visible { outline: 3px solid #7699c5; outline-offset: 5px; }
-.ossa-skip { position: absolute; z-index: 100; top: -80px; left: 16px; padding: .65rem 1rem; color: #fff; background: var(--navy); border-radius: 6px; }
+.ossa-skip { position: absolute; z-index: 100; top: -80px; left: 16px; padding: .65rem 1rem; color: var(--on-navy); background: var(--navy); border-radius: 6px; }
 .ossa-skip:focus { top: 12px; }
-.ossa-topbar { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.96); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
+.ossa-topbar { position: sticky; top: 0; z-index: 40; background: var(--bar); border-bottom: 1px solid var(--line); backdrop-filter: blur(12px); }
 .ossa-topbar-inner { min-height: 68px; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
 .ossa-back { font-size: .9rem; font-weight: 650; color: var(--ink); text-decoration: none; }
 .ossa-back span { color: var(--navy-2); margin-right: .4rem; }
-.ossa-nav { display: flex; gap: 1.5rem; font-size: .85rem; }
+.ossa-nav { margin-left: auto; display: flex; gap: 1.5rem; font-size: .85rem; }
 .ossa-nav a { color: var(--muted); text-decoration: none; }
 .ossa-nav a:hover, .ossa-back:hover { color: var(--navy-2); }
 
 .ossa-hero { padding-top: 64px; padding-bottom: 58px; text-align: center; }
-.ossa-venue { display: inline-flex; align-items: center; gap: .6rem; margin: 0 0 24px; padding: .28rem .85rem; border: 1px solid #d8e2ef; border-radius: 999px; color: var(--navy); background: #f4f7fb; font-size: .82rem; font-weight: 700; letter-spacing: .025em; }
+.ossa-venue { display: inline-flex; align-items: center; gap: .6rem; margin: 0 0 24px; padding: .28rem .85rem; border: 1px solid var(--line); border-radius: 999px; color: var(--navy); background: var(--bg-alt); font-size: .82rem; font-weight: 700; letter-spacing: .025em; }
 .ossa-hero h1 { margin: 0 auto 24px; color: var(--ink); font-family: var(--serif); font-size: clamp(1.7rem, 3.9vw, 3.25rem); line-height: 1.13; letter-spacing: -.025em; font-weight: 400; text-wrap: balance; }
 @media (min-width: 720px) {
   .ossa-hero h1 span { display: block; }
@@ -51,13 +51,13 @@
 .ossa-figure > a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 20px; overflow: hidden; }
 .ossa-figure img { width: 100%; height: auto; }
 .ossa-figure figcaption { color: var(--muted); font-size: .82rem; line-height: 1.65; margin-top: 15px; }
-.ossa-figure figcaption strong { color: #414c5b; }
+.ossa-figure figcaption strong { color: var(--body-text); }
 .ossa-figure figcaption a { color: var(--navy-2); white-space: nowrap; }
 .ossa-overview { padding-block: 48px; background: var(--bg-alt); border-block: 1px solid var(--line); }
-.ossa-summary { margin: 0 0 32px; padding: 16px 20px; background: #fff; border-left: 3px solid #c5d3e4; color: #465261; font-size: .98rem; }
+.ossa-summary { margin: 0 0 32px; padding: 16px 20px; background: var(--bg); border-left: 3px solid var(--outline); color: var(--body-text); font-size: .98rem; }
 .ossa-summary strong { color: var(--navy); }
-.ossa-lead { color: #465261; font-size: 1.03rem; max-width: var(--ossa-reading); margin: 0 0 30px; line-height: 1.75; }
-.ossa-abstract p { color: #46505e; font-size: .96rem; line-height: 1.8; margin: 0; }
+.ossa-lead { color: var(--body-text); font-size: 1.03rem; max-width: var(--ossa-reading); margin: 0 0 30px; line-height: 1.75; }
+.ossa-abstract p { color: var(--body-text); font-size: .96rem; line-height: 1.8; margin: 0; }
 .ossa-abstract p + p { margin-top: .9em; }
 
 .ossa-results { border-top: 1px solid var(--line); padding-block: 56px; }
@@ -78,18 +78,18 @@
 .ossa-table { border-collapse: collapse; width: 100%; font-size: .88rem; }
 .ossa-table caption { text-align: left; color: var(--muted); font-size: .77rem; line-height: 1.6; padding: 0 0 13px; }
 .ossa-table th, .ossa-table td { text-align: left; border-bottom: 1px solid var(--line); padding: 10px 12px; }
-.ossa-table thead th { color: var(--muted); font-size: .77rem; border-top: 1px solid #cdd6e2; }
+.ossa-table thead th { color: var(--muted); font-size: .77rem; border-top: 1px solid var(--outline); }
 .ossa-table tbody th { font-weight: 500; }
 .ossa-table td:last-child, .ossa-table thead th:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.ossa-table .ossa-highlight { background: #eef3f9; color: var(--navy); }
+.ossa-table .ossa-highlight { background: var(--chip); color: var(--navy); }
 .ossa-table .ossa-highlight th, .ossa-table .ossa-highlight td { font-weight: 750; }
 .ossa-result-grid p.ossa-small { font-size: .76rem; line-height: 1.65; margin-top: 14px; }
 .ossa-result-notes article + article { margin-top: 27px; }
-.ossa-result-notes strong { color: #3f526b; }
-.ossa-result-grid .ossa-interpretation { border-left: 2px solid #c5d3e4; padding-left: 18px; margin-top: 28px; margin-bottom: 0; font-size: .8rem; }
+.ossa-result-notes strong { color: var(--body-text); }
+.ossa-result-grid .ossa-interpretation { border-left: 2px solid var(--outline); padding-left: 18px; margin-top: 28px; margin-bottom: 0; font-size: .8rem; }
 
 .ossa-citation-section { background: var(--bg-alt); padding-block: 52px; border-block: 1px solid var(--line); }
-.ossa-bib { margin: 0; padding: 26px 30px; background: #fff; border: 1px solid var(--line); border-radius: 10px; color: #45556a; font-size: .8rem; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ossa-bib { margin: 0; padding: 26px 30px; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; color: var(--secondary); font-size: .8rem; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
 .ossa-bib code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
 .ossa-footer { padding-block: 26px; }
 .ossa-footer > div { display: flex; align-items: center; justify-content: space-between; gap: 20px; color: var(--muted); font-size: .8rem; }
@@ -105,11 +105,13 @@
   .ossa-overview, .ossa-method, .ossa-results { padding-block: 44px; }
 }
 
-@media (max-width: 540px) {
+@media (max-width: 660px) {
   .ossa-page [id] { scroll-margin-top: 108px; }
-  .ossa-topbar-inner { flex-direction: column; gap: 9px; padding-block: 13px 12px; }
+  .ossa-topbar-inner { flex-wrap: wrap; gap: 9px; padding-block: 13px 12px; }
   .ossa-back { font-size: .83rem; }
-  .ossa-nav { gap: 1.6rem; font-size: .76rem; }
+  .ossa-nav { order: 1; width: 100%; justify-content: center; gap: 1.6rem; font-size: .76rem; }
+}
+@media (max-width: 540px) {
   .ossa-hero { padding-top: 32px; }
   .ossa-venue { margin-bottom: 21px; font-size: .74rem; }
   .ossa-hero h1 { font-size: clamp(1.6rem, 6vw, 2.05rem); line-height: 1.16; }
