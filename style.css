@@ -220,6 +220,18 @@ h2.section-title{font-family:var(--serif);font-weight:400;color:var(--ink);
 .project .plinks a:hover,.pub .plinks a:hover{border-color:var(--navy);}
 .pub .plinks{margin:0 0 .7rem;}
 .project.no-fig{grid-template-columns:1fr;}
+.project.life-photo{align-items:center;}
+.life-photo .pfig{display:grid;gap:12px clamp(6px,1vw,12px);
+  width:100%;max-width:570px;justify-self:center;padding:0;background:none;border:0;}
+/* Match column widths to the photos' aspect ratios for equal heights without cropping. */
+#snowboarding .pfig{grid-template-columns:minmax(0,.751fr) minmax(0,1.333fr);}
+#poker .pfig{grid-template-columns:minmax(0,1.201fr) minmax(0,1.333fr);}
+.instructor-certificate{grid-column:1/-1;width:min(85%,320px);justify-self:center;}
+.life-photo .pfig figcaption{grid-column:1/-1;margin-top:0;}
+.life-photo .pdesc:last-child{margin-bottom:0;}
+@media(max-width:540px){
+  .project.life-photo{padding:1rem;}
+}
 
 /* ---------- list blocks (activities / awards) ---------- */
 .list-block{padding:1.6rem 0;border-top:1px solid var(--line);}
