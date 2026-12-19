@@ -1,5 +1,6 @@
 (() => {
-  const key = 'site-theme';
+  // Start returning visitors in dark mode, then remember their next explicit choice.
+  const key = 'site-theme-v2';
   const system = window.matchMedia('(prefers-color-scheme: dark)');
 
   function readTheme() {

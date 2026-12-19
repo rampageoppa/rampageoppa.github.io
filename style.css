@@ -13,6 +13,7 @@
 @font-face{font-family:"ChillKai";font-style:normal;font-weight:400;font-display:swap;
   src:url("fonts/chillkai-name.woff2") format("woff2");unicode-range:U+9AD8,U+6D69,U+7537;}
 :root{
+  color-scheme:light;
   --ink:#211e1a;
   --navy:#824615;
   --navy-2:#884c1a;
