@@ -5,11 +5,11 @@
   function readTheme() {
     try {
       const saved = localStorage.getItem(key);
-      if (saved === 'light' || saved === 'dark') return saved;
+      if (saved === 'light' || saved === 'dark' || saved === 'auto') return saved;
     } catch {
       // Storage can be disabled in private browsing.
     }
-    return 'auto';
+    return 'dark';
   }
 
   let theme = readTheme();
@@ -55,8 +55,7 @@
       theme = event.target.value;
       applyPalette();
       try {
-        if (theme === 'auto') localStorage.removeItem(key);
-        else localStorage.setItem(key, theme);
+        localStorage.setItem(key, theme);
       } catch {
         // The selection still works on this page without storage.
       }

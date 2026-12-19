@@ -4,25 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Haonan (Eric) Gao</title>
-  <meta name="description" content="Haonan (Eric) Gao develops statistical machine learning methods for large, complex datasets, with work on brain networks, multimorbidity in health records, and financial text.">
+  <meta name="description" content="Haonan (Eric) Gao develops statistical and machine learning models for neuroscience, electronic health record analysis, finance, and natural language processing.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script src="theme.js"></script>
-  <link rel="stylesheet" href="style.css?v=654b42d285">
+  <script src="theme.js?v=75238af111"></script>
+  <link rel="stylesheet" href="style.css?v=760ed861ae">
+  <link rel="stylesheet" href="home.css?v=fd152e7b3f">
+  <script src="navigation.js?v=8fa9633f8f" defer></script>
 </head>
-<body>
+<body class="homepage">
 
   <!-- ===================== NAV ===================== -->
   <header class="nav">
     <div class="nav-inner">
       <a class="brand" href="index.html">
-        <img src="images/profile_web.jpg" alt="">
         <span class="nm">Haonan (Eric) Gao <span class="name-zh" lang="zh-Hans">高浩<span>男</span></span></span>
       </a>
-      <nav class="navlinks">
-        <a class="active" href="index.html">Home</a>
+      <nav class="navlinks" id="navigation" aria-label="Main">
+        <a class="active" href="index.html" aria-current="page">Home</a>
         <a href="research.html">Research</a>
         <a href="publications.html">Publications</a>
-        <a href="industry.html">Industry</a>
+        <a href="#experience">Experience</a>
         <a href="activities.html">Activities</a>
         <a href="life.html">Life</a>
         <a href="contact.html">Contact</a>
@@ -31,129 +32,218 @@
     </div>
   </header>
 
-  <!-- ===================== HERO ===================== -->
-  <section class="container">
-    <div class="hero">
-      <div>
-        <p class="eyebrow">Statistical Machine Learning &middot; Interpretable Models &middot; Multimodal Data</p>
+  <main class="home" id="main">
+    <aside class="profile" aria-label="Profile and links">
+      <div class="portrait">
+        <img src="images/profile_web.jpg" alt="Haonan (Eric) Gao" width="800" height="885" fetchpriority="high">
+      </div>
+      <div class="identity">
         <h1>Haonan (Eric) Gao</h1>
-        <p class="bio">
-          I develop statistical machine learning methods for large, complex datasets. My projects have covered
-          brain networks, diseases that develop together over time, and financial text. Across these areas, I ask
-          which patterns hold up in new samples or at a later time, and how much they depend on the way we collect
-          and analyze the data.
-        </p>
-        <p class="bio">
-          I received my M.S. in Biostatistics (Data Science track) from Yale University in 2026, where I worked with
-          <a href="https://www.yizezhao.com/" target="_blank" rel="noopener">Professor Yize Zhao</a>
-          at the Yale School of Public Health and
-          <a href="https://songma.github.io/" target="_blank" rel="noopener">Professor Song Ma</a>
-          at the Yale School of Management. I previously earned a B.S. with high distinction in Computer Science
-          and Statistics, with a minor in Mathematics, from the University of Toronto. After my master&rsquo;s, I
-          joined Polymer Capital Management in New York as a quantitative researcher.
-        </p>
-        <p class="bio">
-          Outside of work and research, I make time for <a href="life.html">the hobbies I love</a>.
-        </p>
-        <div class="btn-row">
-          <a class="btn primary" href="research.html">Explore Research</a>
-          <a class="btn ghost" href="publications.html">View Publications</a>
-        </div>
-        <div class="textlinks">
-          <a href="https://scholar.google.com/citations?user=mujbUDgAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
-          <a href="https://github.com/rampageoppa" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.linkedin.com/in/haonan-gao" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://orcid.org/0009-0002-4957-0189" target="_blank" rel="noopener">ORCID</a>
-          <a href="mailto:eric.gao@yale.edu">Email</a>
-        </div>
+        <p>MSc in Biostats<span>Yale University</span></p>
+        <p>BSc in CS &amp; Stats<span>University of Toronto</span></p>
+        <a class="email" href="mailto:eric.gao@yale.edu">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+          eric.gao@yale.edu
+        </a>
       </div>
-      <img class="hero-photo" src="images/profile_web.jpg" width="800" height="885" alt="Haonan (Eric) Gao">
-    </div>
-  </section>
-
-  <!-- ===================== RESEARCH THEMES ===================== -->
-  <section class="section alt">
-    <div class="container">
-      <h2 class="section-title">Research themes</h2>
-      <div class="grid-2">
-
-        <article class="card">
-          <img class="fig" src="images/thumbs/brain.webp" loading="lazy" alt="">
-          <div class="body">
-            <h3>Brain connectivity &amp; statistical neuroimaging</h3>
-            <p>I led the development of Orthogonal Sparse Subgraph Alignment (OSSA), which identifies sets of brain
-               regions whose structural connectivity aligns with functional connectivity. In the ABCD Study, the
-               selected regions were consistent at the two-year follow-up. I am interested in distinguishing changes
-               in brain connectivity from variation introduced by subnetwork selection.</p>
-            <a class="more" href="research.html#brain">View on Research page &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <img class="fig" src="images/thumbs/multimorbidity.webp" loading="lazy" alt="">
-          <div class="body">
-            <h3>Probabilistic modeling for multimorbidity in longitudinal health data</h3>
-            <p>I helped develop a Bayesian hypergraph model that links overlapping disease groups to shared risk
-               factors in UK Biobank. I designed a prior to discourage redundant groups and contributed to making
-               inference practical at biobank scale. I am interested in whether these groups replicate across
-               hospitals when diagnoses and symptoms are recorded differently.</p>
-            <a class="more" href="research.html#bayesian">View on Research page &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <img class="fig" src="images/thumbs/languages.webp" loading="lazy" alt="">
-          <div class="body">
-            <h3>Multilingual NLP &amp; LLM evaluation</h3>
-            <p>I helped build multilingual evaluation datasets, including a topic classification benchmark spanning
-               more than 200 languages and a sentence simplification dataset for Asian languages. These projects
-               shaped my interest in how model performance varies across languages, especially where training
-               and evaluation data are scarce.</p>
-            <a class="more" href="research.html#nlp">View on Research page &rarr;</a>
-          </div>
-        </article>
-
-        <article class="card">
-          <img class="fig" src="images/thumbs/finance.webp" loading="lazy" alt="">
-          <div class="body">
-            <h3>Text as data in finance</h3>
-            <p>I have worked with Professor Song Ma and Professor Allen Hu as a research assistant on their paper
-               <a href="https://allenanhu.github.io/papers/hm_aiq.pdf" target="_blank" rel="noopener"><i>Putting Marginal Back in Tobin&rsquo;s q</i></a>,
-               which uses language models to measure firms&rsquo; investment opportunities. For each firm and year, a
-               model reads only what was public at the time and proposes the projects the firm could take on next.
-               I built most of the pipeline and the checks that keep later information out of each estimate. I am
-               interested in how to treat a variable produced by a model as an estimate with its own errors.</p>
-            <a class="more" href="research.html#genai">View on Research page &rarr;</a>
-          </div>
-        </article>
-
+      <div class="profile-links">
+        <h2>Links</h2>
+        <a href="files/Haonan_Gao_CV.pdf" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h5"/></svg>
+          CV
+        </a>
+        <a href="https://scholar.google.com/citations?user=mujbUDgAAAAJ&amp;hl=en" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m1 9 11-6 11 6-11 5zM5 11v6q7 5 14 0v-6m3-1v7"/></svg>
+          Google Scholar
+        </a>
+        <a href="https://github.com/rampageoppa" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 22v-3c-4 .8-4-2-6-3M15 22v-4c0-1-.3-1.5-1-2 4-.5 6-2 6-6 0-1.6-.6-3-1.6-4 .4-1 .4-2.4 0-3.5-1.7 0-3.3.9-4 1.4a13 13 0 0 0-4.8 0c-.7-.5-2.3-1.4-4-1.4C5.2 3.6 5.2 5 5.6 6 4.6 7 4 8.4 4 10c0 4 2 5.5 6 6-.7.5-1 1-1 2v1"/></svg>
+          GitHub
+        </a>
+        <a href="https://www.linkedin.com/in/haonan-gao" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3"/><path stroke-width="2.4" d="M7 10v7m0-10v.1M11.5 10v7m0-4.2c0-3.8 5.5-4.1 5.5-.2V17"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://orcid.org/0009-0002-4957-0189" target="_blank" rel="noopener">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 10v7m0-10v.1M11.5 8H13a4.5 4.5 0 0 1 0 9h-1.5z"/></svg>
+          ORCID
+        </a>
       </div>
-    </div>
-  </section>
+    </aside>
 
-  <!-- ===================== EDUCATION ===================== -->
-  <section class="section">
-    <div class="container">
-      <p class="eyebrow">Background</p>
-      <h2 class="section-title">Education</h2>
-      <div class="grid-2">
-        <div class="edu">
-          <p class="deg">M.S.</p>
-          <p class="fd">Biostatistics &middot; Data Science Track</p>
-          <p class="sc">Yale University</p>
-          <p class="lo">New Haven, CT, USA</p>
-          <p class="yr">Sep 2024 &ndash; May 2026</p>
+    <div class="home-content">
+      <div class="intro">
+        <div class="question">
+          <p>Which patterns <span>hold up</span> when the data change?</p>
+          <svg class="network" aria-hidden="true" viewBox="0 0 156 96">
+            <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4">
+              <path d="M13 54Q29 40 37 23L64 46Q51 59 40 79ZM13 54Q33 48 64 46M37 23Q37 52 40 79"/>
+              <path stroke-dasharray="4 5" d="M37 23Q75 8 110 14M40 79Q84 94 120 71M64 46Q84 43 95 52"/>
+              <path d="M95 52Q106 29 110 14L141 35Q127 52 120 71ZM95 52Q115 42 141 35M110 14Q117 44 120 71"/>
+            </g>
+            <g fill="var(--teal)"><circle cx="13" cy="54" r="4"/><circle cx="37" cy="23" r="5"/><circle cx="40" cy="79" r="4.5"/></g>
+            <g fill="var(--blue)"><circle cx="110" cy="14" r="4"/><circle cx="141" cy="35" r="5"/><circle cx="120" cy="71" r="4"/></g>
+            <g fill="var(--navy)"><circle cx="64" cy="46" r="5.5"/><circle cx="95" cy="52" r="5.5"/></g>
+          </svg>
         </div>
-        <div class="edu">
-          <p class="deg">Honor B.S. &middot; High Distinction</p>
-          <p class="fd">Computer Science &amp; Statistics, Mathematics</p>
-          <p class="sc">University of Toronto</p>
-          <p class="lo">Toronto, ON, Canada</p>
-          <p class="yr">Sep 2019 &ndash; May 2024</p>
-        </div>
+        <p>I studied computer science and statistics at the University of Toronto, graduating with high distinction.
+          I then earned my M.S. in Biostatistics at Yale University, where I worked with
+          <a href="https://www.yizezhao.com/" target="_blank" rel="noopener">Prof. Yize Zhao</a> at the School of Public Health and
+          <a href="https://www.songma.org/" target="_blank" rel="noopener">Prof. Song Ma</a> at the School of Management.</p>
+        <p>I build and evaluate statistical and machine learning models for
+          <a class="brain" href="research.html#brain">neuroscience</a>,
+          <a class="health" href="research.html#bayesian">electronic health record (EHR) analysis</a>,
+          <a class="finance" href="research.html#genai">finance</a>, and
+          <a class="language" href="research.html#nlp">natural language processing</a>.
+          Depending on the question, I use Bayesian methods to quantify uncertainty, graph models to capture relationships,
+          and neural networks to learn from text and time series.
+          I&rsquo;m especially interested in how well these models generalize across populations, languages, and time.</p>
+        <p>Outside of work and research, I make time for <a href="life.html">the hobbies I love</a>.</p>
       </div>
+
+      <section id="news" aria-labelledby="news-title">
+        <div class="section-heading">
+          <h2 id="news-title">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M4 13q13-3 19-9l2 20Q15 19 5 20q-3-2-1-7ZM8 20l2 8 4-1-2-7m-2-8 1 7M27 9l2-2m-1 7 3-.5M28 19l2 1"/></svg>
+            News
+          </h2>
+        </div>
+        <ul class="news-list">
+          <li><time datetime="2026-12">Dec 2026</time><span>I presented <a href="projects/ossa/">OSSA</a>, our work on brain connectivity, at <strong>NeurIPS</strong> in Sydney.</span></li>
+          <li><time datetime="2026-07">Jul 2026</time><span>Our <a href="research.html#bayesian">Bayesian hypergraph paper</a> was selected for an oral presentation at <strong>ICML</strong> in Seoul.</span></li>
+          <li><time datetime="2026-06">Jun 2026</time><span>I joined <a href="#polymer">Polymer Capital Management</a> in New York as a Machine Learning Quantitative Researcher.</span></li>
+          <li><time datetime="2026-05">May 2026</time><span>I defended my master&rsquo;s thesis and graduated from <strong>Yale University</strong> with an M.S. in Biostatistics.</span></li>
+        </ul>
+      </section>
+
+      <section id="themes" aria-labelledby="themes-title">
+        <div class="section-heading">
+          <h2 id="themes-title">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M7 5Q14 4 25 5l-1 23Q15 27 6 28ZM11 5l-1 22M4 10h4m-4 6h4m-4 6h4m7-11 6-.3M15 16h4"/></svg>
+            Research
+          </h2>
+          <a href="publications.html">All publications <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="topics">
+          <article class="brain">
+            <svg aria-hidden="true" viewBox="0 0 80 64">
+              <path d="M39 52c-5 10-18 8-20 0-8 0-13-8-10-16-8-7-2-18 4-19C14 9 21 6 27 7c4-5 12-3 12 4Zm4-41c0-7 10-8 13-3 8-1 12 6 12 10 8 4 10 12 5 19 2 8-3 15-11 15-5 10-17 7-19 0Z"/>
+              <path d="m17 30 10-12 3 25Zm35-10 12 11-11 14Zm-22 23 22-23" opacity=".7"/>
+              <g fill="currentColor"><circle cx="17" cy="30" r="2.6"/><circle cx="27" cy="18" r="2"/><circle cx="30" cy="43" r="3"/><circle cx="52" cy="20" r="3"/><circle cx="64" cy="31" r="2"/><circle cx="53" cy="45" r="2"/></g>
+            </svg>
+            <div><h3><a href="research.html#brain">Brain connectivity</a></h3>
+              <p>I led the development of <a href="projects/ossa/">OSSA</a> to find regions where the brain&rsquo;s wiring aligns with its activity. In the ABCD Study, we found similar regions two years later.</p></div>
+          </article>
+          <article class="health">
+            <svg aria-hidden="true" viewBox="0 0 80 64">
+              <ellipse cx="31" cy="26" rx="28" ry="16" transform="rotate(26 31 26)"/><ellipse cx="49" cy="37" rx="27" ry="17" transform="rotate(-29 49 37)"/>
+              <g fill="currentColor"><circle cx="16" cy="19" r="3"/><circle cx="32" cy="18" r="2.5"/><circle cx="28" cy="33" r="2"/><circle cx="42" cy="35" r="4"/><circle cx="62" cy="28" r="2.5"/><circle cx="53" cy="47" r="2.5"/><circle cx="34" cy="51" r="2"/></g>
+            </svg>
+            <div><h3><a href="research.html#bayesian">Shared risk factors across diseases</a></h3>
+              <p>Why do some diseases occur together? I helped develop a Bayesian hypergraph model that links overlapping groups of diseases to shared risk factors in UK Biobank.</p></div>
+          </article>
+          <article class="language">
+            <svg aria-hidden="true" viewBox="0 0 80 64">
+              <path d="M7 13q0-5 6-5l31-1q5 0 5 5v22q0 5-5 5H27l-11 9 2-9h-6q-5 0-5-5ZM54 25h13q5 0 5 5v18q0 4-5 4h-4l1 8-10-8H40q-5 0-5-5v-3"/>
+              <path d="m20 31 7-16 8 16m-12-6h9M52 36h12m-6-5 1 4m2 1q-1 7-10 11m3-10q2 6 10 10"/>
+            </svg>
+            <div><h3><a href="research.html#nlp">Multilingual NLP and evaluation</a></h3>
+              <p>I helped build a topic classification benchmark covering more than 200 languages and a dataset for sentence simplification in Asian languages.</p></div>
+          </article>
+          <article class="finance">
+            <svg aria-hidden="true" viewBox="0 0 80 64">
+              <path d="M13 6h32l10 10v12m0 18v12l-43 1Zm31 0v11l11-1M21 19h14m-14 7h21m-21 7h12M21 50l12-9 9 4 23-18m-9 1 10-2-1 9"/>
+            </svg>
+            <div><h3><a href="research.html#genai">Text as data in finance</a></h3>
+              <p>What investment opportunities could a firm see at a given time? I built a pipeline that lets language models answer this question using only information available then.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">
+            <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="8" cy="6" r="3"/><circle cx="24" cy="26" r="3"/><path d="M11 6h10c8 0 8 10 0 10H11C3 16 3 26 11 26h10"/></svg>
+            Experience
+          </h2>
+        </div>
+        <ol class="timeline">
+          <li class="industry" id="polymer">
+            <span class="dates">Jun 2026 – Present</span>
+            <div class="entry">
+              <span class="kind">Industry</span>
+              <h3>Polymer Capital Management</h3>
+              <p>Machine Learning Quantitative Researcher · New York</p>
+              <p class="note">I use statistical machine learning to develop equity alpha signals for statistical arbitrage.</p>
+            </div>
+          </li>
+          <li class="industry" id="deepmanifold">
+            <span class="dates">Sep 2025 – Dec 2025</span>
+            <div class="entry">
+              <span class="kind">Industry</span>
+              <h3>DeepManifold Inc.</h3>
+              <p>Machine Learning Engineer · Part-time Intern · New York</p>
+              <p class="note">I used sequence models and contrastive learning to group customers by behavior.</p>
+            </div>
+          </li>
+          <li class="research" id="zhao-lab">
+            <span class="dates">May 2025 – Dec 2026</span>
+            <div class="entry">
+              <span class="kind">Research</span>
+              <h3>Yale School of Public Health</h3>
+              <p>Research Assistant · Zhao Lab</p>
+              <p class="note">I worked on <a href="projects/ossa/">brain connectivity</a> and <a href="research.html#bayesian">shared disease risk</a> with Prof. Yize Zhao.</p>
+            </div>
+          </li>
+          <li class="research" id="yale-som">
+            <span class="dates">Sep 2024 – Present</span>
+            <div class="entry">
+              <span class="kind">Research</span>
+              <h3>Yale School of Management</h3>
+              <p>Research Assistant</p>
+              <p class="note">I worked with Prof. Song Ma and Prof. Allen Hu on <a href="https://allenanhu.github.io/papers/hm_aiq.pdf" target="_blank" rel="noopener"><i>Putting Marginal Back in Tobin&rsquo;s q</i></a>.</p>
+            </div>
+          </li>
+          <li class="education" id="yale">
+            <span class="dates">Sep 2024 – May 2026</span>
+            <div class="entry">
+              <span class="kind">Education</span>
+              <h3>Yale University</h3>
+              <p>M.S. in Biostatistics · Data Science Track</p>
+              <p class="note">New Haven, CT, USA</p>
+            </div>
+          </li>
+          <li class="research" id="lee-lab">
+            <span class="dates">Sep 2022 – Mar 2024</span>
+            <div class="entry">
+              <span class="kind">Research</span>
+              <h3>University of Toronto</h3>
+              <p>Research Assistant · Lee Lab, Department of Computer Science</p>
+              <p class="note">I helped build <a href="research.html#nlp">multilingual benchmarks</a> for text classification and sentence simplification.</p>
+            </div>
+          </li>
+          <li class="industry" id="huawei">
+            <span class="dates">Apr 2022 – May 2023</span>
+            <div class="entry">
+              <span class="kind">Industry</span>
+              <h3>Huawei Technologies Canada</h3>
+              <p>Cloud Data Engineer · Full-time · Toronto</p>
+              <p class="note">I built tools for data migration across data centers and optimized SQL queries.</p>
+            </div>
+          </li>
+          <li class="education" id="toronto">
+            <span class="dates">Sep 2019 – May 2024</span>
+            <div class="entry">
+              <span class="kind">Education</span>
+              <h3>University of Toronto</h3>
+              <p>Honor B.S. with High Distinction · Computer Science and Statistics</p>
+              <p class="note">Minor in Mathematics · Toronto, ON, Canada</p>
+            </div>
+          </li>
+        </ol>
+      </section>
     </div>
-  </section>
+  </main>
 
   <!-- ===================== FOOTER ===================== -->
   <footer class="footer">
